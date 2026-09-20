@@ -1,7 +1,7 @@
 ### Hi there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
-- 🔭 I’m currently a Software Engineer at Microsoft
-- 💻 I studied at UCLA and I have interned at Microsoft, Workato, and Avi Networks
+- 🔭 I’m currently a Software Engineer at zstripe
+- 💻 I studied at UCLA
 - ⚡ Fun fact: I love sports analytics!
 - 📫 How to reach me: kathirilango11@gmail.com
 
@@ -20,7 +20,6 @@
 ### 🌐 Find me online
 <p>
 <a href="http://kathirilango.com"><img height="40" src="https://raw.githubusercontent.com/Kathirilango/Kathirilango/main/icon/logo_white.png"></a>&nbsp;&nbsp;
-<a href="https://twitter.com/kathirilango11"><img height="40" src="https://raw.githubusercontent.com/Kathirilango/Kathirilango/main/icon/twitter.png"></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/kathirilango/"><img height="40" src="https://raw.githubusercontent.com/Kathirilango/Kathirilango/main/icon/linkedin.png"></a>
 </p>
 <!--
