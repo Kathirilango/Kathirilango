@@ -1,6 +1,6 @@
 ### Hi there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
-- 🔭 I’m currently a Software Engineer at zstripe
+- 🔭 I’m currently a Software Engineer at Stripe
 - 💻 I studied at UCLA
 - ⚡ Fun fact: I love sports analytics!
 - 📫 How to reach me: kathirilango11@gmail.com
